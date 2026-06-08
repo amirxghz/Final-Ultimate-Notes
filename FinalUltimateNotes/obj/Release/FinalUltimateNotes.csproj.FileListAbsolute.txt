@@ -1,0 +1,62 @@
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\bin\Release\Resources\GoodVibes.wav
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\bin\Release\Resources\SpecialGothicExpandedOne-Regular.ttf
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\bin\Release\Resources\BackgroundTetto.png
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\bin\Release\Resources\BackgroundPalcoscenico .png
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\bin\Release\Resources\BackgroundStreetZone.png
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\bin\Release\FinalUltimateNotes.exe.config
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\bin\Release\FinalUltimateNotes.exe
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\bin\Release\FinalUltimateNotes.pdb
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\bin\Release\aa-ER\FinalUltimateNotes.resources.dll
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\bin\Release\aa-DJ\FinalUltimateNotes.resources.dll
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Release\FinalUltimateNotes.FrmClassifica.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Release\FinalUltimateNotes.FrmConfermaStar.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Release\FinalUltimateNotes.FrmFinalità.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Release\FinalUltimateNotes.FrmGiocatoreIniziale.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Release\FinalUltimateNotes.FrmGiocoInPausa.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Release\FinalUltimateNotes.FrmPersonalizzazione.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Release\FinalUltimateNotes.FrmRiepilogoPartita.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Release\FinalUltimateNotes.FrmSelezionaNickname.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Release\FinalUltimateNotes.FrmInizio.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Release\FinalUltimateNotes.FrmGioco.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Release\FinalUltimateNotes.FrmSelezionaStar.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Release\FinalUltimateNotes.Properties.Resources.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Release\FinalUltimateNotes.FrmGioco.aa-ER.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Release\FinalUltimateNotes.FrmRiepilogoPartita.aa-DJ.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Release\FinalUltimateNotes.csproj.GenerateResource.cache
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Release\FinalUltimateNotes.csproj.CoreCompileInputs.cache
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Release\aa-ER\FinalUltimateNotes.resources.dll
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Release\aa-DJ\FinalUltimateNotes.resources.dll
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Release\FinalUltimateNotes.exe
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Release\FinalUltimateNotes.pdb
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Release\FinalUltimateNotes.csprojAssemblyReference.cache
+C:\Users\amirg\OneDrive\Desktop\Visual Studio\FinalUltimateNotes\FinalUltimateNotes\bin\Release\Resources\GoodVibes.wav
+C:\Users\amirg\OneDrive\Desktop\Visual Studio\FinalUltimateNotes\FinalUltimateNotes\bin\Release\Resources\SpecialGothicExpandedOne-Regular.ttf
+C:\Users\amirg\OneDrive\Desktop\Visual Studio\FinalUltimateNotes\FinalUltimateNotes\bin\Release\Resources\BackgroundTetto.png
+C:\Users\amirg\OneDrive\Desktop\Visual Studio\FinalUltimateNotes\FinalUltimateNotes\bin\Release\Resources\BackgroundPalcoscenico .png
+C:\Users\amirg\OneDrive\Desktop\Visual Studio\FinalUltimateNotes\FinalUltimateNotes\bin\Release\Resources\BackgroundStreetZone.png
+C:\Users\amirg\OneDrive\Desktop\Visual Studio\FinalUltimateNotes\FinalUltimateNotes\bin\Release\FinalUltimateNotes.exe.config
+C:\Users\amirg\OneDrive\Desktop\Visual Studio\FinalUltimateNotes\FinalUltimateNotes\bin\Release\FinalUltimateNotes.exe
+C:\Users\amirg\OneDrive\Desktop\Visual Studio\FinalUltimateNotes\FinalUltimateNotes\bin\Release\FinalUltimateNotes.pdb
+C:\Users\amirg\OneDrive\Desktop\Visual Studio\FinalUltimateNotes\FinalUltimateNotes\bin\Release\aa-ER\FinalUltimateNotes.resources.dll
+C:\Users\amirg\OneDrive\Desktop\Visual Studio\FinalUltimateNotes\FinalUltimateNotes\bin\Release\aa-DJ\FinalUltimateNotes.resources.dll
+C:\Users\amirg\OneDrive\Desktop\Visual Studio\FinalUltimateNotes\FinalUltimateNotes\obj\Release\FinalUltimateNotes.csprojAssemblyReference.cache
+C:\Users\amirg\OneDrive\Desktop\Visual Studio\FinalUltimateNotes\FinalUltimateNotes\obj\Release\FinalUltimateNotes.FrmClassifica.resources
+C:\Users\amirg\OneDrive\Desktop\Visual Studio\FinalUltimateNotes\FinalUltimateNotes\obj\Release\FinalUltimateNotes.FrmConfermaStar.resources
+C:\Users\amirg\OneDrive\Desktop\Visual Studio\FinalUltimateNotes\FinalUltimateNotes\obj\Release\FinalUltimateNotes.FrmFinalità.resources
+C:\Users\amirg\OneDrive\Desktop\Visual Studio\FinalUltimateNotes\FinalUltimateNotes\obj\Release\FinalUltimateNotes.FrmGiocatoreIniziale.resources
+C:\Users\amirg\OneDrive\Desktop\Visual Studio\FinalUltimateNotes\FinalUltimateNotes\obj\Release\FinalUltimateNotes.FrmGiocoInPausa.resources
+C:\Users\amirg\OneDrive\Desktop\Visual Studio\FinalUltimateNotes\FinalUltimateNotes\obj\Release\FinalUltimateNotes.FrmPersonalizzazione.resources
+C:\Users\amirg\OneDrive\Desktop\Visual Studio\FinalUltimateNotes\FinalUltimateNotes\obj\Release\FinalUltimateNotes.FrmRiepilogoPartita.resources
+C:\Users\amirg\OneDrive\Desktop\Visual Studio\FinalUltimateNotes\FinalUltimateNotes\obj\Release\FinalUltimateNotes.FrmSelezionaNickname.resources
+C:\Users\amirg\OneDrive\Desktop\Visual Studio\FinalUltimateNotes\FinalUltimateNotes\obj\Release\FinalUltimateNotes.FrmInizio.resources
+C:\Users\amirg\OneDrive\Desktop\Visual Studio\FinalUltimateNotes\FinalUltimateNotes\obj\Release\FinalUltimateNotes.FrmGioco.resources
+C:\Users\amirg\OneDrive\Desktop\Visual Studio\FinalUltimateNotes\FinalUltimateNotes\obj\Release\FinalUltimateNotes.FrmSelezionaStar.resources
+C:\Users\amirg\OneDrive\Desktop\Visual Studio\FinalUltimateNotes\FinalUltimateNotes\obj\Release\FinalUltimateNotes.Properties.Resources.resources
+C:\Users\amirg\OneDrive\Desktop\Visual Studio\FinalUltimateNotes\FinalUltimateNotes\obj\Release\FinalUltimateNotes.FrmGioco.aa-ER.resources
+C:\Users\amirg\OneDrive\Desktop\Visual Studio\FinalUltimateNotes\FinalUltimateNotes\obj\Release\FinalUltimateNotes.FrmRiepilogoPartita.aa-DJ.resources
+C:\Users\amirg\OneDrive\Desktop\Visual Studio\FinalUltimateNotes\FinalUltimateNotes\obj\Release\FinalUltimateNotes.csproj.GenerateResource.cache
+C:\Users\amirg\OneDrive\Desktop\Visual Studio\FinalUltimateNotes\FinalUltimateNotes\obj\Release\FinalUltimateNotes.csproj.CoreCompileInputs.cache
+C:\Users\amirg\OneDrive\Desktop\Visual Studio\FinalUltimateNotes\FinalUltimateNotes\obj\Release\aa-ER\FinalUltimateNotes.resources.dll
+C:\Users\amirg\OneDrive\Desktop\Visual Studio\FinalUltimateNotes\FinalUltimateNotes\obj\Release\aa-DJ\FinalUltimateNotes.resources.dll
+C:\Users\amirg\OneDrive\Desktop\Visual Studio\FinalUltimateNotes\FinalUltimateNotes\obj\Release\FinalUltimateNotes.exe
+C:\Users\amirg\OneDrive\Desktop\Visual Studio\FinalUltimateNotes\FinalUltimateNotes\obj\Release\FinalUltimateNotes.pdb

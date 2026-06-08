@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.34031.82
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FinalUltimateNotes", "FinalUltimateNotes\FinalUltimateNotes.csproj", "{9CDFF355-3A01-40D2-B109-F9D1A395E0AA}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "SetupFUN", "SetupFUN\SetupFUN.vdproj", "{096460B5-03DA-4A57-BC3C-53BBE42BFBCC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9CDFF355-3A01-40D2-B109-F9D1A395E0AA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9CDFF355-3A01-40D2-B109-F9D1A395E0AA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9CDFF355-3A01-40D2-B109-F9D1A395E0AA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9CDFF355-3A01-40D2-B109-F9D1A395E0AA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{096460B5-03DA-4A57-BC3C-53BBE42BFBCC}.Debug|Any CPU.ActiveCfg = Debug
+		{096460B5-03DA-4A57-BC3C-53BBE42BFBCC}.Release|Any CPU.ActiveCfg = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D011BC55-70F3-4E96-9543-16400B729291}
+	EndGlobalSection
+EndGlobal

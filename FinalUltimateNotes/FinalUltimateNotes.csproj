@@ -1,0 +1,326 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{9CDFF355-3A01-40D2-B109-F9D1A395E0AA}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>FinalUltimateNotes</RootNamespace>
+    <AssemblyName>FinalUltimateNotes</AssemblyName>
+    <TargetFrameworkVersion>v4.6.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="FrmClassifica.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmClassifica.Designer.cs">
+      <DependentUpon>FrmClassifica.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmConfermaStar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmConfermaStar.Designer.cs">
+      <DependentUpon>FrmConfermaStar.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmFinalità.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmFinalità.Designer.cs">
+      <DependentUpon>FrmFinalità.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmGiocatoreIniziale.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmGiocatoreIniziale.Designer.cs">
+      <DependentUpon>FrmGiocatoreIniziale.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmGiocoInPausa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmGiocoInPausa.Designer.cs">
+      <DependentUpon>FrmGiocoInPausa.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmPersonalizzazione.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmPersonalizzazione.Designer.cs">
+      <DependentUpon>FrmPersonalizzazione.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmRiepilogoPartita.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmRiepilogoPartita.Designer.cs">
+      <DependentUpon>FrmRiepilogoPartita.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmSelezionaNickname.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmSelezionaNickname.Designer.cs">
+      <DependentUpon>FrmSelezionaNickname.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmInizio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmInizio.Designer.cs">
+      <DependentUpon>FrmInizio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmGioco.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmGioco.Designer.cs">
+      <DependentUpon>FrmGioco.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmSelezionaStar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmSelezionaStar.Designer.cs">
+      <DependentUpon>FrmSelezionaStar.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="FrmClassifica.resx">
+      <DependentUpon>FrmClassifica.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmConfermaStar.resx">
+      <DependentUpon>FrmConfermaStar.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmFinalità.resx">
+      <DependentUpon>FrmFinalità.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmGiocatoreIniziale.resx">
+      <DependentUpon>FrmGiocatoreIniziale.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmGioco.aa-ER.resx">
+      <DependentUpon>FrmGioco.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmGiocoInPausa.resx">
+      <DependentUpon>FrmGiocoInPausa.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmPersonalizzazione.resx">
+      <DependentUpon>FrmPersonalizzazione.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmRiepilogoPartita.aa-DJ.resx">
+      <DependentUpon>FrmRiepilogoPartita.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmRiepilogoPartita.resx">
+      <DependentUpon>FrmRiepilogoPartita.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmSelezionaNickname.resx">
+      <DependentUpon>FrmSelezionaNickname.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmInizio.resx">
+      <DependentUpon>FrmInizio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmGioco.resx">
+      <DependentUpon>FrmGioco.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmSelezionaStar.resx">
+      <DependentUpon>FrmSelezionaStar.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <EmbeddedResource Include="Resources\SpecialGothicExpandedOne-Regular.ttf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Final Ultimate Notes.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\11.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\21.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\31.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\41.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Final Ultimate Notes-Sfondo %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\casa icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\6.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\7.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\8.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\9.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Final Ultimate Notes-Sfondo %284%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Final Ultimate Notes-Sfondo %285%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\jokerinho.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Final Ultimate Notes-Background3 %283%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Final Ultimate Notes-Background3 %282%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Final Ultimate Notes-Background3 %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\kirby.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\dadi.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\random.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\orso.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\BackgroundTetto.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\BackgroundPalcoscenico .png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\BackgroundStreetZone.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="bin\Debug\" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Select Button Sound Effect %28mp3cut.net%29.wav" />
+    <None Include="Resources\Select Button Sound Effect.wav" />
+    <None Include="Resources\UI Game Sound Design Showcase Immersive Audio for Game Interfaces %28mp3cut.net%29 %281%29.wav" />
+    <None Include="Resources\UI Game Sound Design Showcase Immersive Audio for Game Interfaces %28mp3cut.net%29.wav" />
+    <None Include="Resources\Voicy_Alert.wav" />
+    <None Include="Resources\SoundEffectButton.wav" />
+    <None Include="Resources\SoundEffectScore.wav" />
+    <None Include="Resources\SoundEffectRiepilogoPartita.wav" />
+    <None Include="Resources\PausaIcon.png" />
+    <None Include="Resources\SecondoGiocatoreInizialeGIF.gif" />
+    <None Include="Resources\PrimoGiocatoreInizialeGIF.gif" />
+    <None Include="Resources\RiepilogoPartita %282%29.png" />
+    <None Include="Resources\RiepilogoPartita %281%29.png" />
+    <None Include="Resources\milo_emote.png" />
+    <None Include="Resources\kali_emote.png" />
+    <None Include="Resources\lil_kodi_emote.png" />
+    <None Include="Resources\RiepilogoPartita.png" />
+    <None Include="Resources\SchermataPareggio.png" />
+    <None Include="Resources\OrdinamentoDecrescenteIcon.png" />
+    <None Include="Resources\OrdinamentoCrescenteIcon.png" />
+    <None Include="Resources\ordina icon.jpg" />
+    <None Include="Resources\lil_kodi %281%29.png" />
+    <None Include="Resources\milo %281%29.png" />
+    <None Include="Resources\kali %281%29.png" />
+    <None Include="Resources\Selezione %282%29.png" />
+    <None Include="Resources\Selezione %281%29.png" />
+    <None Include="Resources\Selezione.png" />
+    <None Include="Resources\MusicaOFF.png" />
+    <None Include="Resources\MusicaON.png" />
+    <None Include="Resources\lil_kodi_triste %281%29.png" />
+    <None Include="Resources\kali_triste.png" />
+    <None Include="Resources\lil_kodi_triste.png" />
+    <None Include="Resources\milo_triste.png" />
+    <None Include="Resources\kali_felice.png" />
+    <None Include="Resources\milo_felice.png" />
+    <None Include="Resources\lil_kodi_felice.png" />
+    <None Include="Resources\AggressiveVibes.wav" />
+    <Content Include="Resources\BoomBaby.wav" />
+    <None Include="Resources\duskell_felice.png" />
+    <None Include="Resources\duskell_triste.png" />
+    <None Include="Resources\FiltroIcon.png" />
+    <None Include="Resources\CercaIcon.png" />
+    <None Include="Resources\EliminaIcon.png" />
+    <None Include="Resources\duskell_emote.png" />
+    <None Include="Resources\GiocoInPausaIcon.png" />
+    <Content Include="Resources\GoodVibes.wav">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

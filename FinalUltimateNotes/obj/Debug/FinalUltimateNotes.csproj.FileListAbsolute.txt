@@ -1,0 +1,654 @@
+C:\Users\st10859\Desktop\FinalUltimateNotes\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe.config
+C:\Users\st10859\Desktop\FinalUltimateNotes\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe
+C:\Users\st10859\Desktop\FinalUltimateNotes\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.pdb
+C:\Users\st10859\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csprojAssemblyReference.cache
+C:\Users\st10859\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.Form1.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.Properties.Resources.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.GenerateResource.cache
+C:\Users\st10859\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.CoreCompileInputs.cache
+C:\Users\st10859\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.exe
+C:\Users\st10859\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.pdb
+C:\Users\st10859\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.Form2.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe.config
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.pdb
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csprojAssemblyReference.cache
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.Properties.Resources.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.GenerateResource.cache
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.CoreCompileInputs.cache
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.exe
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.pdb
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.frmSelezionaNickname.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.frmInizio.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.frmGioco.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.frmInizioPrimoGiocatore.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.frmInizioSecondoGiocatore.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csprojAssemblyReference.cache
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.exe
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.pdb
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe.config
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.pdb
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.frmInizioPrimoGiocatore.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.frmInizioSecondoGiocatore.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.frmSelezionaNickname.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.frmInizio.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.frmGioco.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.Properties.Resources.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.GenerateResource.cache
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.CoreCompileInputs.cache
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.frmSelezionaStar.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.frmStarSceltaDuskell.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.frmStarSceltaKali.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.frmStarSceltaLilKodi.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.frmStarSceltaMilo.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes frecce da finire\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe.config
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes frecce da finire\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes frecce da finire\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.pdb
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes frecce da finire\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csprojAssemblyReference.cache
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes frecce da finire\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.frmInizioPrimoGiocatore.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes frecce da finire\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.frmInizioSecondoGiocatore.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes frecce da finire\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.frmSelezionaNickname.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes frecce da finire\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.frmInizio.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes frecce da finire\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.frmGioco.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes frecce da finire\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.frmSelezionaStar.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes frecce da finire\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.frmStarSceltaDuskell.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes frecce da finire\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.frmStarSceltaKali.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes frecce da finire\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.frmStarSceltaLilKodi.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes frecce da finire\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.frmStarSceltaMilo.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes frecce da finire\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.Properties.Resources.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes frecce da finire\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.GenerateResource.cache
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes frecce da finire\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.CoreCompileInputs.cache
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes frecce da finire\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.exe
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes frecce da finire\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.pdb
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 27_02\FinalUltimateNotes\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe.config
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 27_02\FinalUltimateNotes\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 27_02\FinalUltimateNotes\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.pdb
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 27_02\FinalUltimateNotes\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csprojAssemblyReference.cache
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 27_02\FinalUltimateNotes\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.frmInizioPrimoGiocatore.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 27_02\FinalUltimateNotes\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.frmInizioSecondoGiocatore.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 27_02\FinalUltimateNotes\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.frmSelezionaNickname.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 27_02\FinalUltimateNotes\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.frmInizio.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 27_02\FinalUltimateNotes\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.frmGioco.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 27_02\FinalUltimateNotes\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.frmSelezionaStar.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 27_02\FinalUltimateNotes\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.frmStarSceltaDuskell.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 27_02\FinalUltimateNotes\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.frmStarSceltaKali.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 27_02\FinalUltimateNotes\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.frmStarSceltaLilKodi.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 27_02\FinalUltimateNotes\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.frmStarSceltaMilo.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 27_02\FinalUltimateNotes\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.Properties.Resources.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 27_02\FinalUltimateNotes\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.GenerateResource.cache
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 27_02\FinalUltimateNotes\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.CoreCompileInputs.cache
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 27_02\FinalUltimateNotes\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.exe
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 27_02\FinalUltimateNotes\FinalUltimateNotes (2)\FinalUltimateNotes (2)\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.pdb
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe.config
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.pdb
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csprojAssemblyReference.cache
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.frmInizioPrimoGiocatore.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.frmInizioSecondoGiocatore.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.frmSelezionaNickname.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.frmInizio.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.frmGioco.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.frmSelezionaStar.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.frmStarSceltaDuskell.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.frmStarSceltaKali.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.frmStarSceltaLilKodi.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.frmStarSceltaMilo.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.Properties.Resources.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.GenerateResource.cache
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.CoreCompileInputs.cache
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.exe
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.pdb
+C:\Users\st10859\Desktop\FinalUltimateNotes 7_3\FinalUltimateNotes 7_3\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csprojAssemblyReference.cache
+C:\Users\st10859\Desktop\FinalUltimateNotes 7_3\FinalUltimateNotes 7_3\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.exe
+C:\Users\st10859\Desktop\FinalUltimateNotes 7_3\FinalUltimateNotes 7_3\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.pdb
+C:\Users\st10859\Desktop\FinalUltimateNotes 7_3\FinalUltimateNotes 7_3\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe.config
+C:\Users\st10859\Desktop\FinalUltimateNotes 7_3\FinalUltimateNotes 7_3\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe
+C:\Users\st10859\Desktop\FinalUltimateNotes 7_3\FinalUltimateNotes 7_3\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.pdb
+C:\Users\st10859\Desktop\FinalUltimateNotes 7_3\FinalUltimateNotes 7_3\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmInizioPrimoGiocatore.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 7_3\FinalUltimateNotes 7_3\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmInizioSecondoGiocatore.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 7_3\FinalUltimateNotes 7_3\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmSelezionaNickname.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 7_3\FinalUltimateNotes 7_3\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmInizio.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 7_3\FinalUltimateNotes 7_3\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGioco.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 7_3\FinalUltimateNotes 7_3\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmSelezionaStar.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 7_3\FinalUltimateNotes 7_3\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmStarSceltaDuskell.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 7_3\FinalUltimateNotes 7_3\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmStarSceltaKali.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 7_3\FinalUltimateNotes 7_3\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.frmStarSceltaLilKodi.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 7_3\FinalUltimateNotes 7_3\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmStarSceltaMilo.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 7_3\FinalUltimateNotes 7_3\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.Properties.Resources.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 7_3\FinalUltimateNotes 7_3\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.GenerateResource.cache
+C:\Users\st10859\Desktop\FinalUltimateNotes 7_3\FinalUltimateNotes 7_3\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.CoreCompileInputs.cache
+C:\Users\st10859\Desktop\FinalUltimateNotes 10_3\FinalUltimateNotes 7_3\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe.config
+C:\Users\st10859\Desktop\FinalUltimateNotes 10_3\FinalUltimateNotes 7_3\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe
+C:\Users\st10859\Desktop\FinalUltimateNotes 10_3\FinalUltimateNotes 7_3\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.pdb
+C:\Users\st10859\Desktop\FinalUltimateNotes 10_3\FinalUltimateNotes 7_3\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csprojAssemblyReference.cache
+C:\Users\st10859\Desktop\FinalUltimateNotes 10_3\FinalUltimateNotes 7_3\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmInizioPrimoGiocatore.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 10_3\FinalUltimateNotes 7_3\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmInizioSecondoGiocatore.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 10_3\FinalUltimateNotes 7_3\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmSelezionaNickname.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 10_3\FinalUltimateNotes 7_3\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmInizio.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 10_3\FinalUltimateNotes 7_3\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGioco.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 10_3\FinalUltimateNotes 7_3\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmSelezionaStar.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 10_3\FinalUltimateNotes 7_3\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmStarSceltaDuskell.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 10_3\FinalUltimateNotes 7_3\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmStarSceltaKali.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 10_3\FinalUltimateNotes 7_3\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.frmStarSceltaLilKodi.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 10_3\FinalUltimateNotes 7_3\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmStarSceltaMilo.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 10_3\FinalUltimateNotes 7_3\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.Properties.Resources.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 10_3\FinalUltimateNotes 7_3\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.GenerateResource.cache
+C:\Users\st10859\Desktop\FinalUltimateNotes 10_3\FinalUltimateNotes 7_3\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.CoreCompileInputs.cache
+C:\Users\st10859\Desktop\FinalUltimateNotes 10_3\FinalUltimateNotes 7_3\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.exe
+C:\Users\st10859\Desktop\FinalUltimateNotes 10_3\FinalUltimateNotes 7_3\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.pdb
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 10_3 v2\FinalUltimateNotes 10_3\FinalUltimateNotes 7_3\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csprojAssemblyReference.cache
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 10_3 v2\FinalUltimateNotes 10_3\FinalUltimateNotes 7_3\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.exe
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 10_3 v2\FinalUltimateNotes 10_3\FinalUltimateNotes 7_3\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.pdb
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 10_3 v2\FinalUltimateNotes 10_3\FinalUltimateNotes 7_3\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe.config
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 10_3 v2\FinalUltimateNotes 10_3\FinalUltimateNotes 7_3\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 10_3 v2\FinalUltimateNotes 10_3\FinalUltimateNotes 7_3\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.pdb
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 10_3 v2\FinalUltimateNotes 10_3\FinalUltimateNotes 7_3\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmInizioPrimoGiocatore.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 10_3 v2\FinalUltimateNotes 10_3\FinalUltimateNotes 7_3\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmInizioSecondoGiocatore.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 10_3 v2\FinalUltimateNotes 10_3\FinalUltimateNotes 7_3\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmSelezionaNickname.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 10_3 v2\FinalUltimateNotes 10_3\FinalUltimateNotes 7_3\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmInizio.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 10_3 v2\FinalUltimateNotes 10_3\FinalUltimateNotes 7_3\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGioco.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 10_3 v2\FinalUltimateNotes 10_3\FinalUltimateNotes 7_3\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmSelezionaStar.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 10_3 v2\FinalUltimateNotes 10_3\FinalUltimateNotes 7_3\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmStarSceltaDuskell.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 10_3 v2\FinalUltimateNotes 10_3\FinalUltimateNotes 7_3\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmStarSceltaKali.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 10_3 v2\FinalUltimateNotes 10_3\FinalUltimateNotes 7_3\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.frmStarSceltaLilKodi.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 10_3 v2\FinalUltimateNotes 10_3\FinalUltimateNotes 7_3\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmStarSceltaMilo.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 10_3 v2\FinalUltimateNotes 10_3\FinalUltimateNotes 7_3\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.Properties.Resources.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 10_3 v2\FinalUltimateNotes 10_3\FinalUltimateNotes 7_3\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.GenerateResource.cache
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 10_3 v2\FinalUltimateNotes 10_3\FinalUltimateNotes 7_3\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.CoreCompileInputs.cache
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_Ghouzlani_DAmico\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe.config
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_Ghouzlani_DAmico\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_Ghouzlani_DAmico\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.pdb
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_Ghouzlani_DAmico\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csprojAssemblyReference.cache
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_Ghouzlani_DAmico\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmSelezionaNickname.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_Ghouzlani_DAmico\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmInizio.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_Ghouzlani_DAmico\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGioco.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_Ghouzlani_DAmico\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmSelezionaStar.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_Ghouzlani_DAmico\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.Properties.Resources.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_Ghouzlani_DAmico\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.GenerateResource.cache
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_Ghouzlani_DAmico\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.CoreCompileInputs.cache
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_Ghouzlani_DAmico\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.exe
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_Ghouzlani_DAmico\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.pdb
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_Ghouzlani_DAmico\FinalUltimateNotes\bin\Debug\Resources\SpecialGothicExpandedOne-Regular.ttf
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_Ghouzlani_DAmico\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGiocatoreIniziale.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_Ghouzlani_DAmico\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmConfermaStar.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_Ghouzlani_DAmico\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmAltro.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_Ghouzlani_DAmico\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmFinalità.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_Ghouzlani_DAmico\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmRiepilogoPartita.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_Ghouzlani_DAmico\FinalUltimateNotes\bin\Debug\aa-DJ\FinalUltimateNotes.resources.dll
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_Ghouzlani_DAmico\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmRiepilogoPartita.aa-DJ.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_Ghouzlani_DAmico\FinalUltimateNotes\obj\Debug\aa-DJ\FinalUltimateNotes.resources.dll
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes_05_07\FinalUltimateNotes_Ghouzlani_DAmico\FinalUltimateNotes\bin\Debug\Resources\SpecialGothicExpandedOne-Regular.ttf
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes_05_07\FinalUltimateNotes_Ghouzlani_DAmico\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe.config
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes_05_07\FinalUltimateNotes_Ghouzlani_DAmico\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes_05_07\FinalUltimateNotes_Ghouzlani_DAmico\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.pdb
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes_05_07\FinalUltimateNotes_Ghouzlani_DAmico\FinalUltimateNotes\bin\Debug\aa-DJ\FinalUltimateNotes.resources.dll
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes_05_07\FinalUltimateNotes_Ghouzlani_DAmico\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csprojAssemblyReference.cache
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes_05_07\FinalUltimateNotes_Ghouzlani_DAmico\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmConfermaStar.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes_05_07\FinalUltimateNotes_Ghouzlani_DAmico\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmFinalità.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes_05_07\FinalUltimateNotes_Ghouzlani_DAmico\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGiocatoreIniziale.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes_05_07\FinalUltimateNotes_Ghouzlani_DAmico\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmAltro.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes_05_07\FinalUltimateNotes_Ghouzlani_DAmico\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmRiepilogoPartita.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes_05_07\FinalUltimateNotes_Ghouzlani_DAmico\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmSelezionaNickname.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes_05_07\FinalUltimateNotes_Ghouzlani_DAmico\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmInizio.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes_05_07\FinalUltimateNotes_Ghouzlani_DAmico\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGioco.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes_05_07\FinalUltimateNotes_Ghouzlani_DAmico\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmSelezionaStar.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes_05_07\FinalUltimateNotes_Ghouzlani_DAmico\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.Properties.Resources.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes_05_07\FinalUltimateNotes_Ghouzlani_DAmico\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmRiepilogoPartita.aa-DJ.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes_05_07\FinalUltimateNotes_Ghouzlani_DAmico\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.GenerateResource.cache
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes_05_07\FinalUltimateNotes_Ghouzlani_DAmico\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.CoreCompileInputs.cache
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes_05_07\FinalUltimateNotes_Ghouzlani_DAmico\FinalUltimateNotes\obj\Debug\aa-DJ\FinalUltimateNotes.resources.dll
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes_05_07\FinalUltimateNotes_Ghouzlani_DAmico\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.exe
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes_05_07\FinalUltimateNotes_Ghouzlani_DAmico\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.pdb
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_05_08\FinalUltimateNotes\bin\Debug\Resources\SpecialGothicExpandedOne-Regular.ttf
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_05_08\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe.config
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_05_08\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_05_08\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.pdb
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_05_08\FinalUltimateNotes\bin\Debug\aa-DJ\FinalUltimateNotes.resources.dll
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_05_08\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csprojAssemblyReference.cache
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_05_08\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmConfermaStar.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_05_08\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmFinalità.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_05_08\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGiocatoreIniziale.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_05_08\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmRiepilogoPartita.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_05_08\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmSelezionaNickname.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_05_08\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmInizio.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_05_08\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGioco.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_05_08\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmSelezionaStar.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_05_08\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.Properties.Resources.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_05_08\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmRiepilogoPartita.aa-DJ.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_05_08\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.GenerateResource.cache
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_05_08\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.CoreCompileInputs.cache
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_05_08\FinalUltimateNotes\obj\Debug\aa-DJ\FinalUltimateNotes.resources.dll
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_05_08\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.exe
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_05_08\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.pdb
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_05_08\FinalUltimateNotes\bin\Debug\Resources\BackgroundTetto.png
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_05_08\FinalUltimateNotes\bin\Debug\Resources\BackgroundPalcoscenico .png
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_05_08\FinalUltimateNotes\bin\Debug\Resources\BackgroundStreetZone.png
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_05_08\FinalUltimateNotes\bin\Debug\Resources\GoodVibes.wav
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_05_08\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmPersonalizzazione.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes_05_08\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmClassifica.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_08\FinalUltimateNotes\FinalUltimateNotes\bin\Debug\Resources\GoodVibes.wav
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_08\FinalUltimateNotes\FinalUltimateNotes\bin\Debug\Resources\SpecialGothicExpandedOne-Regular.ttf
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_08\FinalUltimateNotes\FinalUltimateNotes\bin\Debug\Resources\BackgroundTetto.png
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_08\FinalUltimateNotes\FinalUltimateNotes\bin\Debug\Resources\BackgroundPalcoscenico .png
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_08\FinalUltimateNotes\FinalUltimateNotes\bin\Debug\Resources\BackgroundStreetZone.png
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_08\FinalUltimateNotes\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe.config
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_08\FinalUltimateNotes\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_08\FinalUltimateNotes\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.pdb
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_08\FinalUltimateNotes\FinalUltimateNotes\bin\Debug\aa-DJ\FinalUltimateNotes.resources.dll
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_08\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csprojAssemblyReference.cache
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_08\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmClassifica.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_08\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmConfermaStar.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_08\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmFinalità.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_08\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGiocatoreIniziale.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_08\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmPersonalizzazione.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_08\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmRiepilogoPartita.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_08\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmSelezionaNickname.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_08\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmInizio.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_08\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGioco.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_08\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmSelezionaStar.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_08\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.Properties.Resources.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_08\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmRiepilogoPartita.aa-DJ.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_08\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.GenerateResource.cache
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_08\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.CoreCompileInputs.cache
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_08\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\aa-DJ\FinalUltimateNotes.resources.dll
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_08\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.exe
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_08\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.pdb
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_09\FinalUltimateNotes\bin\Debug\Resources\GoodVibes.wav
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_09\FinalUltimateNotes\bin\Debug\Resources\SpecialGothicExpandedOne-Regular.ttf
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_09\FinalUltimateNotes\bin\Debug\Resources\BackgroundTetto.png
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_09\FinalUltimateNotes\bin\Debug\Resources\BackgroundPalcoscenico .png
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_09\FinalUltimateNotes\bin\Debug\Resources\BackgroundStreetZone.png
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_09\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe.config
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_09\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_09\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.pdb
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_09\FinalUltimateNotes\bin\Debug\aa-DJ\FinalUltimateNotes.resources.dll
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_09\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csprojAssemblyReference.cache
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_09\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmClassifica.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_09\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmConfermaStar.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_09\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmFinalità.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_09\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGiocatoreIniziale.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_09\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmPersonalizzazione.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_09\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmRiepilogoPartita.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_09\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmSelezionaNickname.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_09\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmInizio.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_09\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGioco.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_09\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmSelezionaStar.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_09\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.Properties.Resources.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_09\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmRiepilogoPartita.aa-DJ.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_09\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.GenerateResource.cache
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_09\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.CoreCompileInputs.cache
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_09\FinalUltimateNotes\obj\Debug\aa-DJ\FinalUltimateNotes.resources.dll
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_09\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.exe
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_09\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.pdb
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_09\FinalUltimateNotes\bin\Debug\aa-ER\FinalUltimateNotes.resources.dll
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_09\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGioco.aa-ER.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_09\FinalUltimateNotes\obj\Debug\aa-ER\FinalUltimateNotes.resources.dll
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\bin\Debug\Resources\GoodVibes.wav
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\bin\Debug\Resources\SpecialGothicExpandedOne-Regular.ttf
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\bin\Debug\Resources\BackgroundTetto.png
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\bin\Debug\Resources\BackgroundPalcoscenico .png
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\bin\Debug\Resources\BackgroundStreetZone.png
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe.config
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.pdb
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\bin\Debug\aa-ER\FinalUltimateNotes.resources.dll
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\bin\Debug\aa-DJ\FinalUltimateNotes.resources.dll
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csprojAssemblyReference.cache
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmClassifica.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmConfermaStar.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmFinalità.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGiocatoreIniziale.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmPersonalizzazione.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmRiepilogoPartita.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmSelezionaNickname.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmInizio.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGioco.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmSelezionaStar.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.Properties.Resources.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGioco.aa-ER.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmRiepilogoPartita.aa-DJ.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.GenerateResource.cache
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.CoreCompileInputs.cache
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\aa-ER\FinalUltimateNotes.resources.dll
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\aa-DJ\FinalUltimateNotes.resources.dll
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.exe
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.pdb
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_15\FinalUltimateNotes\bin\Debug\Resources\GoodVibes.wav
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_15\FinalUltimateNotes\bin\Debug\Resources\SpecialGothicExpandedOne-Regular.ttf
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_15\FinalUltimateNotes\bin\Debug\Resources\BackgroundTetto.png
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_15\FinalUltimateNotes\bin\Debug\Resources\BackgroundPalcoscenico .png
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_15\FinalUltimateNotes\bin\Debug\Resources\BackgroundStreetZone.png
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_15\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe.config
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_15\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_15\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.pdb
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_15\FinalUltimateNotes\bin\Debug\aa-ER\FinalUltimateNotes.resources.dll
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_15\FinalUltimateNotes\bin\Debug\aa-DJ\FinalUltimateNotes.resources.dll
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_15\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csprojAssemblyReference.cache
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_15\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmClassifica.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_15\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmConfermaStar.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_15\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmFinalità.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_15\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGiocatoreIniziale.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_15\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmPersonalizzazione.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_15\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmRiepilogoPartita.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_15\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmSelezionaNickname.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_15\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmInizio.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_15\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGioco.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_15\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmSelezionaStar.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_15\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.Properties.Resources.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_15\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGioco.aa-ER.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_15\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmRiepilogoPartita.aa-DJ.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_15\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.GenerateResource.cache
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_15\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.CoreCompileInputs.cache
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_15\FinalUltimateNotes\obj\Debug\aa-ER\FinalUltimateNotes.resources.dll
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_15\FinalUltimateNotes\obj\Debug\aa-DJ\FinalUltimateNotes.resources.dll
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_15\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.exe
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_15\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.pdb
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_17\FinalUltimateNotes\bin\Debug\Resources\GoodVibes.wav
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_17\FinalUltimateNotes\bin\Debug\Resources\SpecialGothicExpandedOne-Regular.ttf
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_17\FinalUltimateNotes\bin\Debug\Resources\BackgroundTetto.png
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_17\FinalUltimateNotes\bin\Debug\Resources\BackgroundPalcoscenico .png
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_17\FinalUltimateNotes\bin\Debug\Resources\BackgroundStreetZone.png
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_17\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe.config
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_17\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_17\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.pdb
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_17\FinalUltimateNotes\bin\Debug\aa-ER\FinalUltimateNotes.resources.dll
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_17\FinalUltimateNotes\bin\Debug\aa-DJ\FinalUltimateNotes.resources.dll
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_17\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csprojAssemblyReference.cache
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_17\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmClassifica.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_17\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmConfermaStar.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_17\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmFinalità.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_17\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGiocatoreIniziale.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_17\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmPersonalizzazione.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_17\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmRiepilogoPartita.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_17\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmSelezionaNickname.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_17\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmInizio.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_17\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGioco.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_17\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmSelezionaStar.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_17\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.Properties.Resources.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_17\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGioco.aa-ER.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_17\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmRiepilogoPartita.aa-DJ.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_17\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.GenerateResource.cache
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_17\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.CoreCompileInputs.cache
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_17\FinalUltimateNotes\obj\Debug\aa-ER\FinalUltimateNotes.resources.dll
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_17\FinalUltimateNotes\obj\Debug\aa-DJ\FinalUltimateNotes.resources.dll
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_17\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.exe
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_17\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.pdb
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_18\FinalUltimateNotes\bin\Debug\Resources\GoodVibes.wav
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_18\FinalUltimateNotes\bin\Debug\Resources\SpecialGothicExpandedOne-Regular.ttf
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_18\FinalUltimateNotes\bin\Debug\Resources\BackgroundTetto.png
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_18\FinalUltimateNotes\bin\Debug\Resources\BackgroundPalcoscenico .png
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_18\FinalUltimateNotes\bin\Debug\Resources\BackgroundStreetZone.png
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_18\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe.config
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_18\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_18\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.pdb
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_18\FinalUltimateNotes\bin\Debug\aa-ER\FinalUltimateNotes.resources.dll
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_18\FinalUltimateNotes\bin\Debug\aa-DJ\FinalUltimateNotes.resources.dll
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_18\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csprojAssemblyReference.cache
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_18\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmClassifica.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_18\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmConfermaStar.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_18\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmFinalità.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_18\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGiocatoreIniziale.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_18\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmPersonalizzazione.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_18\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmRiepilogoPartita.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_18\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmSelezionaNickname.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_18\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmInizio.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_18\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGioco.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_18\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmSelezionaStar.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_18\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.Properties.Resources.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_18\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGioco.aa-ER.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_18\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmRiepilogoPartita.aa-DJ.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_18\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.GenerateResource.cache
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_18\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.CoreCompileInputs.cache
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_18\FinalUltimateNotes\obj\Debug\aa-ER\FinalUltimateNotes.resources.dll
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_18\FinalUltimateNotes\obj\Debug\aa-DJ\FinalUltimateNotes.resources.dll
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_18\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.exe
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_18\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.pdb
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_19\FinalUltimateNotes\bin\Debug\Resources\GoodVibes.wav
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_19\FinalUltimateNotes\bin\Debug\Resources\SpecialGothicExpandedOne-Regular.ttf
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_19\FinalUltimateNotes\bin\Debug\Resources\BackgroundTetto.png
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_19\FinalUltimateNotes\bin\Debug\Resources\BackgroundPalcoscenico .png
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_19\FinalUltimateNotes\bin\Debug\Resources\BackgroundStreetZone.png
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_19\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe.config
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_19\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_19\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.pdb
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_19\FinalUltimateNotes\bin\Debug\aa-ER\FinalUltimateNotes.resources.dll
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_19\FinalUltimateNotes\bin\Debug\aa-DJ\FinalUltimateNotes.resources.dll
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_19\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csprojAssemblyReference.cache
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_19\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmClassifica.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_19\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmConfermaStar.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_19\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmFinalità.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_19\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGiocatoreIniziale.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_19\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmPersonalizzazione.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_19\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmRiepilogoPartita.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_19\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmSelezionaNickname.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_19\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmInizio.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_19\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGioco.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_19\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmSelezionaStar.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_19\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.Properties.Resources.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_19\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGioco.aa-ER.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_19\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmRiepilogoPartita.aa-DJ.resources
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_19\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.GenerateResource.cache
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_19\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.CoreCompileInputs.cache
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_19\FinalUltimateNotes\obj\Debug\aa-ER\FinalUltimateNotes.resources.dll
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_19\FinalUltimateNotes\obj\Debug\aa-DJ\FinalUltimateNotes.resources.dll
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_19\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.exe
+C:\Users\st10859\OneDrive - IIS MARCONI PIERALISI - JESI\Desktop\FinalUltimateNotes 05_19\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.pdb
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_21\FinalUltimateNotes\bin\Debug\Resources\GoodVibes.wav
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_21\FinalUltimateNotes\bin\Debug\Resources\SpecialGothicExpandedOne-Regular.ttf
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_21\FinalUltimateNotes\bin\Debug\Resources\BackgroundTetto.png
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_21\FinalUltimateNotes\bin\Debug\Resources\BackgroundPalcoscenico .png
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_21\FinalUltimateNotes\bin\Debug\Resources\BackgroundStreetZone.png
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_21\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe.config
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_21\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_21\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.pdb
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_21\FinalUltimateNotes\bin\Debug\aa-ER\FinalUltimateNotes.resources.dll
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_21\FinalUltimateNotes\bin\Debug\aa-DJ\FinalUltimateNotes.resources.dll
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_21\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csprojAssemblyReference.cache
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_21\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmClassifica.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_21\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmConfermaStar.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_21\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmFinalità.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_21\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGiocatoreIniziale.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_21\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGiocoInPausa.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_21\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmPersonalizzazione.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_21\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmRiepilogoPartita.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_21\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmSelezionaNickname.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_21\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmInizio.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_21\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGioco.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_21\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmSelezionaStar.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_21\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.Properties.Resources.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_21\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGioco.aa-ER.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_21\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmRiepilogoPartita.aa-DJ.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_21\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.GenerateResource.cache
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_21\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.CoreCompileInputs.cache
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_21\FinalUltimateNotes\obj\Debug\aa-ER\FinalUltimateNotes.resources.dll
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_21\FinalUltimateNotes\obj\Debug\aa-DJ\FinalUltimateNotes.resources.dll
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_21\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.exe
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_21\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.pdb
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGiocoInPausa.resources
+C:\Users\diego\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csprojAssemblyReference.cache
+C:\Users\diego\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmClassifica.resources
+C:\Users\diego\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmConfermaStar.resources
+C:\Users\diego\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmFinalità.resources
+C:\Users\diego\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGiocatoreIniziale.resources
+C:\Users\diego\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGiocoInPausa.resources
+C:\Users\diego\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmPersonalizzazione.resources
+C:\Users\diego\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmRiepilogoPartita.resources
+C:\Users\diego\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmSelezionaNickname.resources
+C:\Users\diego\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmInizio.resources
+C:\Users\diego\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGioco.resources
+C:\Users\diego\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmSelezionaStar.resources
+C:\Users\diego\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.Properties.Resources.resources
+C:\Users\diego\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGioco.aa-ER.resources
+C:\Users\diego\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmRiepilogoPartita.aa-DJ.resources
+C:\Users\diego\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.GenerateResource.cache
+C:\Users\diego\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.CoreCompileInputs.cache
+C:\Users\diego\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.exe
+C:\Users\diego\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.pdb
+C:\Users\diego\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\bin\Debug\Resources\GoodVibes.wav
+C:\Users\diego\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\bin\Debug\Resources\SpecialGothicExpandedOne-Regular.ttf
+C:\Users\diego\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\bin\Debug\Resources\BackgroundTetto.png
+C:\Users\diego\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\bin\Debug\Resources\BackgroundPalcoscenico .png
+C:\Users\diego\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\bin\Debug\Resources\BackgroundStreetZone.png
+C:\Users\diego\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe.config
+C:\Users\diego\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe
+C:\Users\diego\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.pdb
+C:\Users\diego\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\bin\Debug\aa-ER\FinalUltimateNotes.resources.dll
+C:\Users\diego\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\bin\Debug\aa-DJ\FinalUltimateNotes.resources.dll
+C:\Users\diego\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\aa-ER\FinalUltimateNotes.resources.dll
+C:\Users\diego\OneDrive\Desktop\FinalUltimateNotes\FinalUltimateNotes\obj\Debug\aa-DJ\FinalUltimateNotes.resources.dll
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_23\FinalUltimateNotes\bin\Debug\Resources\GoodVibes.wav
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_23\FinalUltimateNotes\bin\Debug\Resources\SpecialGothicExpandedOne-Regular.ttf
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_23\FinalUltimateNotes\bin\Debug\Resources\BackgroundTetto.png
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_23\FinalUltimateNotes\bin\Debug\Resources\BackgroundPalcoscenico .png
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_23\FinalUltimateNotes\bin\Debug\Resources\BackgroundStreetZone.png
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_23\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe.config
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_23\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_23\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.pdb
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_23\FinalUltimateNotes\bin\Debug\aa-ER\FinalUltimateNotes.resources.dll
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_23\FinalUltimateNotes\bin\Debug\aa-DJ\FinalUltimateNotes.resources.dll
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_23\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csprojAssemblyReference.cache
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_23\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmClassifica.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_23\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmConfermaStar.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_23\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmFinalità.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_23\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGiocatoreIniziale.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_23\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGiocoInPausa.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_23\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmPersonalizzazione.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_23\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmRiepilogoPartita.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_23\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmSelezionaNickname.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_23\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmInizio.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_23\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGioco.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_23\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmSelezionaStar.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_23\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.Properties.Resources.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_23\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGioco.aa-ER.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_23\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmRiepilogoPartita.aa-DJ.resources
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_23\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.GenerateResource.cache
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_23\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.CoreCompileInputs.cache
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_23\FinalUltimateNotes\obj\Debug\aa-ER\FinalUltimateNotes.resources.dll
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_23\FinalUltimateNotes\obj\Debug\aa-DJ\FinalUltimateNotes.resources.dll
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_23\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.exe
+C:\Users\amirg\OneDrive\Desktop\FinalUltimateNotes 05_23\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.pdb
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_23_v2\FinalUltimateNotes 05_23\FinalUltimateNotes\bin\Debug\Resources\GoodVibes.wav
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_23_v2\FinalUltimateNotes 05_23\FinalUltimateNotes\bin\Debug\Resources\SpecialGothicExpandedOne-Regular.ttf
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_23_v2\FinalUltimateNotes 05_23\FinalUltimateNotes\bin\Debug\Resources\BackgroundTetto.png
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_23_v2\FinalUltimateNotes 05_23\FinalUltimateNotes\bin\Debug\Resources\BackgroundPalcoscenico .png
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_23_v2\FinalUltimateNotes 05_23\FinalUltimateNotes\bin\Debug\Resources\BackgroundStreetZone.png
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_23_v2\FinalUltimateNotes 05_23\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe.config
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_23_v2\FinalUltimateNotes 05_23\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_23_v2\FinalUltimateNotes 05_23\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.pdb
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_23_v2\FinalUltimateNotes 05_23\FinalUltimateNotes\bin\Debug\aa-ER\FinalUltimateNotes.resources.dll
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_23_v2\FinalUltimateNotes 05_23\FinalUltimateNotes\bin\Debug\aa-DJ\FinalUltimateNotes.resources.dll
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_23_v2\FinalUltimateNotes 05_23\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csprojAssemblyReference.cache
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_23_v2\FinalUltimateNotes 05_23\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmClassifica.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_23_v2\FinalUltimateNotes 05_23\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmConfermaStar.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_23_v2\FinalUltimateNotes 05_23\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmFinalità.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_23_v2\FinalUltimateNotes 05_23\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGiocatoreIniziale.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_23_v2\FinalUltimateNotes 05_23\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGiocoInPausa.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_23_v2\FinalUltimateNotes 05_23\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmPersonalizzazione.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_23_v2\FinalUltimateNotes 05_23\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmRiepilogoPartita.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_23_v2\FinalUltimateNotes 05_23\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmSelezionaNickname.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_23_v2\FinalUltimateNotes 05_23\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmInizio.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_23_v2\FinalUltimateNotes 05_23\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGioco.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_23_v2\FinalUltimateNotes 05_23\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmSelezionaStar.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_23_v2\FinalUltimateNotes 05_23\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.Properties.Resources.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_23_v2\FinalUltimateNotes 05_23\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGioco.aa-ER.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_23_v2\FinalUltimateNotes 05_23\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmRiepilogoPartita.aa-DJ.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_23_v2\FinalUltimateNotes 05_23\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.GenerateResource.cache
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_23_v2\FinalUltimateNotes 05_23\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.CoreCompileInputs.cache
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_23_v2\FinalUltimateNotes 05_23\FinalUltimateNotes\obj\Debug\aa-ER\FinalUltimateNotes.resources.dll
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_23_v2\FinalUltimateNotes 05_23\FinalUltimateNotes\obj\Debug\aa-DJ\FinalUltimateNotes.resources.dll
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_23_v2\FinalUltimateNotes 05_23\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.exe
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_23_v2\FinalUltimateNotes 05_23\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.pdb
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_24\FinalUltimateNotes\bin\Debug\Resources\GoodVibes.wav
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_24\FinalUltimateNotes\bin\Debug\Resources\SpecialGothicExpandedOne-Regular.ttf
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_24\FinalUltimateNotes\bin\Debug\Resources\BackgroundTetto.png
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_24\FinalUltimateNotes\bin\Debug\Resources\BackgroundPalcoscenico .png
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_24\FinalUltimateNotes\bin\Debug\Resources\BackgroundStreetZone.png
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_24\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe.config
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_24\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_24\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.pdb
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_24\FinalUltimateNotes\bin\Debug\aa-ER\FinalUltimateNotes.resources.dll
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_24\FinalUltimateNotes\bin\Debug\aa-DJ\FinalUltimateNotes.resources.dll
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_24\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csprojAssemblyReference.cache
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_24\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmClassifica.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_24\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmConfermaStar.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_24\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmFinalità.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_24\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGiocatoreIniziale.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_24\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGiocoInPausa.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_24\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmPersonalizzazione.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_24\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmRiepilogoPartita.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_24\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmSelezionaNickname.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_24\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmInizio.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_24\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGioco.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_24\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmSelezionaStar.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_24\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.Properties.Resources.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_24\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGioco.aa-ER.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_24\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmRiepilogoPartita.aa-DJ.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_24\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.GenerateResource.cache
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_24\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.CoreCompileInputs.cache
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_24\FinalUltimateNotes\obj\Debug\aa-ER\FinalUltimateNotes.resources.dll
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_24\FinalUltimateNotes\obj\Debug\aa-DJ\FinalUltimateNotes.resources.dll
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_24\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.exe
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_24\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.pdb
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_26\FinalUltimateNotes\bin\Debug\Resources\GoodVibes.wav
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_26\FinalUltimateNotes\bin\Debug\Resources\SpecialGothicExpandedOne-Regular.ttf
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_26\FinalUltimateNotes\bin\Debug\Resources\BackgroundTetto.png
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_26\FinalUltimateNotes\bin\Debug\Resources\BackgroundPalcoscenico .png
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_26\FinalUltimateNotes\bin\Debug\Resources\BackgroundStreetZone.png
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_26\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe.config
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_26\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_26\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.pdb
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_26\FinalUltimateNotes\bin\Debug\aa-ER\FinalUltimateNotes.resources.dll
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_26\FinalUltimateNotes\bin\Debug\aa-DJ\FinalUltimateNotes.resources.dll
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_26\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csprojAssemblyReference.cache
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_26\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmClassifica.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_26\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmConfermaStar.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_26\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmFinalità.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_26\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGiocatoreIniziale.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_26\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGiocoInPausa.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_26\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmPersonalizzazione.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_26\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmRiepilogoPartita.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_26\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmSelezionaNickname.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_26\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmInizio.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_26\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGioco.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_26\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmSelezionaStar.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_26\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.Properties.Resources.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_26\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGioco.aa-ER.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_26\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmRiepilogoPartita.aa-DJ.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_26\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.GenerateResource.cache
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_26\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.CoreCompileInputs.cache
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_26\FinalUltimateNotes\obj\Debug\aa-ER\FinalUltimateNotes.resources.dll
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_26\FinalUltimateNotes\obj\Debug\aa-DJ\FinalUltimateNotes.resources.dll
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_26\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.exe
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_26\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.pdb
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_27\FinalUltimateNotes\bin\Debug\Resources\GoodVibes.wav
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_27\FinalUltimateNotes\bin\Debug\Resources\SpecialGothicExpandedOne-Regular.ttf
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_27\FinalUltimateNotes\bin\Debug\Resources\BackgroundTetto.png
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_27\FinalUltimateNotes\bin\Debug\Resources\BackgroundPalcoscenico .png
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_27\FinalUltimateNotes\bin\Debug\Resources\BackgroundStreetZone.png
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_27\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe.config
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_27\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.exe
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_27\FinalUltimateNotes\bin\Debug\FinalUltimateNotes.pdb
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_27\FinalUltimateNotes\bin\Debug\aa-ER\FinalUltimateNotes.resources.dll
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_27\FinalUltimateNotes\bin\Debug\aa-DJ\FinalUltimateNotes.resources.dll
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_27\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csprojAssemblyReference.cache
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_27\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmClassifica.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_27\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmConfermaStar.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_27\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmFinalità.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_27\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGiocatoreIniziale.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_27\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGiocoInPausa.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_27\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmPersonalizzazione.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_27\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmRiepilogoPartita.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_27\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmSelezionaNickname.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_27\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmInizio.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_27\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGioco.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_27\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmSelezionaStar.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_27\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.Properties.Resources.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_27\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmGioco.aa-ER.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_27\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.FrmRiepilogoPartita.aa-DJ.resources
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_27\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.GenerateResource.cache
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_27\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.csproj.CoreCompileInputs.cache
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_27\FinalUltimateNotes\obj\Debug\aa-ER\FinalUltimateNotes.resources.dll
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_27\FinalUltimateNotes\obj\Debug\aa-DJ\FinalUltimateNotes.resources.dll
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_27\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.exe
+C:\Users\st10859\Desktop\FinalUltimateNotes 05_27\FinalUltimateNotes\obj\Debug\FinalUltimateNotes.pdb
